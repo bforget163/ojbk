@@ -1,0 +1,119 @@
+{
+    "name": "ojbk",
+    "displayName": "ojbk",
+    "description": "",
+    "version": "0.0.1",
+    "author": {
+        "name": "bforget",
+        "email": "bforget@163.com"
+    },
+    "publisher": "bforget",
+    "repository": {
+        "type": "git",
+        "url": ""
+    },
+    "engines": {
+        "vscode": "^1.96.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "activationEvents": [],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "ojbk.trim",
+                "title": "去首尾空白"
+            },
+            {
+                "command": "ojbk.reduce_line_height",
+                "title": "去大片空行"
+            },
+            {
+                "command": "ojbk.fix_line_height1",
+                "title": "单倍行距"
+            },
+            {
+                "command": "ojbk.fix_line_height2",
+                "title": "双倍行距"
+            },
+            {
+                "command": "ojbk.format_paragraph",
+                "title": "整理段落换行"
+            },
+            {
+                "command": "ojbk.translator",
+                "title": "繁体转简体"
+            }
+        ],
+        "menus": {
+            "editor/context": [
+                {
+                    "command": "ojbk.trim",
+                    "group": "navigation@11"
+                },
+                {
+                    "command": "ojbk.reduce_line_height",
+                    "group": "navigation@21"
+                },
+                {
+                    "command": "ojbk.fix_line_height1",
+                    "group": "navigation@22"
+                },
+                {
+                    "command": "ojbk.fix_line_height2",
+                    "group": "navigation@23"
+                },
+                {
+                    "command": "ojbk.format_paragraph",
+                    "group": "navigation@31"
+                },
+                {
+                    "command": "ojbk.translator",
+                    "group": "navigation@41"
+                }
+            ]
+        },
+        "languages": [
+            {
+                "id": "txt",
+                "aliases": [
+                    "SM",
+                    "txt",
+                    "TXT"
+                ],
+                "extensions": [
+                    ".txt"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "txt",
+                "scopeName": "text.ojbk.txt",
+                "path": "./syntaxes/txt.tmLanguage.json"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "pretest": "npm run compile && npm run lint",
+        "lint": "eslint src --ext ts",
+        "test": "vscode-test"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.96.0",
+        "@types/mocha": "^10.0.7",
+        "@types/node": "20.x",
+        "@typescript-eslint/eslint-plugin": "^7.14.1",
+        "@typescript-eslint/parser": "^7.11.0",
+        "eslint": "^8.57.0",
+        "typescript": "^5.4.5",
+        "@vscode/test-cli": "^0.0.9",
+        "@vscode/test-electron": "^2.4.0"
+    }
+}

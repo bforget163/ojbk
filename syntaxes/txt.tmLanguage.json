@@ -1,0 +1,50 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "txt",
+	"patterns": [
+		{
+			"include": "#keywords"
+		},
+		{
+			"include": "#sections"
+		}
+	],
+	"repository": {
+		"keywords": {
+			"patterns": [{
+				"name": "keyword.other.txt.blue",
+				"match": "贞操锁|贞操带|贞K带|贞C带|肛塞|尿道塞|尿道锁|肛塞|手铐|脚铐|脚拷|脚镣|脚链|镣铐|锁链|链子|项圈|颈环|口塞|口枷|口球|口环|鸟笼|乳环|鼻环|舌环|阴环|拉珠|蜡烛|跳蛋|导尿管|钥匙|遥控器|按摩棒|笼子|狗笼|木马|乳夹|单手套|束腰|开口器|震动棒|束腰|尾巴|玩具|道具|乳钉|紧身衣"
+			},{
+				"name": "keyword.control.txt.pink",
+				"match": "束缚|调教|捆绑|扩张|穿刺|口交|拘束|憋尿|放尿|排尿|尿尿|导尿|高潮|寸止|驷马|灌肠|露出|口交|深喉|滴蜡|自慰|榨乳|电击|扩张|囚禁|监禁|排泄"
+			},{
+				"name": "comment.line.txt.green",
+				"match": "尿道|肛门|屁眼|屁股|乳头|乳房|膀胱|菊穴|喉咙|阴唇|阴蒂|乳头|龟头|阴茎|阳具|阴道|子宫"
+			},{
+				"name": "support.function",
+				"match": "锁|密码|枷|镣|铐|拷|拴|绳|虐恋|SM|sm|D环|女奴|母狗|女S|女仆|女犬|母狗|女装|萝莉|伪娘|伪装|连体|乳胶|绑|缚|绳子|尿|栓|金属|性奴"
+			}]
+		},
+		"sections": {
+			"patterns": [
+				{
+					"name": "markup.bold.txt",
+					"match": "^[　 ]*第([一二三四五六七八九零十百千万]+)章.*"
+				},
+				{
+					"name": "markup.bold.txt",
+					"match": "^[　 ]*第([\\d\\.]+)章.*"
+				},
+				{
+					"name": "markup.bold.txt",
+					"match": "^[　 ]*[\\(\\[\\{\\<《（［]([一二三四五六七八九零十百千万\\d]+)[\\)\\]\\}\\>》）］].*"
+				},
+				{
+					"name": "markup.bold.txt",
+					"match": "^[　 ]*\\d+$"
+				}
+			]
+		}
+	},
+	"scopeName": "text.ojbk.txt"
+}
