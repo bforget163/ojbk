@@ -1,6 +1,6 @@
 {
 	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
-	"name": "txt",
+	"name": "Plain Text",
 	"patterns": [
 		{
 			"include": "#keywords"
@@ -41,10 +41,10 @@
 				},
 				{
 					"name": "markup.bold.txt",
-					"match": "^[　 ]*\\d+$"
+					"match": "^\\d+[ \\.]?.*"
 				}
 			]
 		}
 	},
-	"scopeName": "text.ojbk.txt"
+	"scopeName": "text.plain"
 }

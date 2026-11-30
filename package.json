@@ -75,25 +75,11 @@
                 }
             ]
         },
-        "languages": [
-            {
-                "id": "txt",
-                "aliases": [
-                    "SM",
-                    "txt",
-                    "TXT"
-                ],
-                "extensions": [
-                    ".txt"
-                ],
-                "configuration": "./language-configuration.json"
-            }
-        ],
         "grammars": [
             {
-                "language": "txt",
-                "scopeName": "text.ojbk.txt",
-                "path": "./syntaxes/txt.tmLanguage.json"
+                "language": "plaintext",
+                "scopeName": "text.plain",
+                "path": "./syntaxes/plaintext.tmLanguage.json"
             }
         ]
     },
